@@ -25,17 +25,6 @@ enum MujoTheme {
     )
     static let glassAccent = brandAccent
 
-    static func regularFont(
-        size: CGFloat,
-        relativeTo _: Font.TextStyle
-    ) -> Font {
-        .system(
-            size: size,
-            weight: .regular,
-            design: .rounded
-        )
-    }
-
     static func mediumFont(
         size: CGFloat,
         relativeTo textStyle: Font.TextStyle
@@ -53,17 +42,6 @@ enum MujoTheme {
     ) -> Font {
         .custom(
             fontItalic,
-            size: size,
-            relativeTo: textStyle
-        )
-    }
-
-    static func semiboldFont(
-        size: CGFloat,
-        relativeTo textStyle: Font.TextStyle
-    ) -> Font {
-        .custom(
-            fontSemibold,
             size: size,
             relativeTo: textStyle
         )

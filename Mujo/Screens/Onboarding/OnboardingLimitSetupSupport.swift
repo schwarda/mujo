@@ -852,8 +852,6 @@ enum OnboardingPreviewData {
 enum OnboardingAssetName {
     static let badgeLight = "Badge_light"
     static let badgeDark = "Badge_dark"
-    static let homeScreenWidgetLight = "HomeScreenWidget_light"
-    static let homeScreenWidgetDark = "HomeScreenWidget_dark"
     static let launchLogo = "LaunchLogo"
 }
 

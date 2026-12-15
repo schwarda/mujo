@@ -504,29 +504,6 @@ struct OnboardingLimitSetupView: View {
                 .opacity(revealProgress)
                 .offset(y: 4 * (1 - revealProgress))
 
-//                HStack(alignment: .center, spacing: 16) {
-//                    Image(systemName: "bell.badge")
-//                        .font(.system(size: 20, weight: .semibold))
-//                        .foregroundStyle(.tint)
-//
-//                    Text(
-//                        "Next, Mujø will ask to send notifications. Without them, it can’t tell you when you reach your limit."
-//                    )
-//                    .font(MujoTheme.mediumFont(
-//                        size: OnboardingTypography.supporting,
-//                        relativeTo: .subheadline
-//                    ))
-//                    .foregroundStyle(.tint)
-//                    .fixedSize(horizontal: false, vertical: true)
-//                }
-//                .padding(.horizontal, 18)
-//                .padding(.vertical, 16)
-//                .glassEffect(.clear, in: .rect(cornerRadius: 24))
-//                .padding(.horizontal, 28)
-//                .padding(.top, 28)
-
-//                Spacer(minLength: 28)
-
                 OnboardingPrimaryButton(action: {
                     advance(to: .activityScope)
                 }) {
